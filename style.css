@@ -79,7 +79,6 @@ body {
 /* SLIDE 1: COVER */
 .slide-cover {
   background: var(--white);
-  position: relative;
 }
 
 .cover-accent {
