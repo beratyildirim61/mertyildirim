@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tam Sesli Bankacılık Asistanı — Ziraat Bankası</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="deck" id="deck">
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+    <main class="slides-viewport">
+      <!-- SLIDE 1: KAPAK -->
+      <section class="slide slide-cover active" data-slide="1">
+        <div class="cover-accent"></div>
+        <div class="cover-inner">
+          <div class="cover-top">
+            <img src="media/image1.png" alt="Ziraat Bankası" class="cover-logo" />
+            <span class="slide-badge">SUNUM · 2026</span>
+          </div>
+          <div class="cover-body">
+            <h1>Tam Sesli<br /><span>Bankacılık</span> Asistanı</h1>
+            <p class="cover-subtitle">
+              <strong>Ekrana</strong> dokunmadan; giriş, havale ve SMS doğrulamayı sohbet
+              <strong>içinde</strong> tamamlayan erişilebilir mobil bankacılık deneyimi.
+            </p>
+          </div>
+          <div class="cover-footer">
+            <div class="presenter-card">
+              <div class="presenter-avatar">MY</div>
+              <div>
+                <div class="presenter-name">Mert YILDIRIM</div>
+                <div class="presenter-id">Sicil No: ZBB03651</div>
+              </div>
+            </div>
+            <button class="btn-primary" id="startBtn">Sunuma Başla →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: PROBLEM & ÇÖZÜM -->
+      <section class="slide slide-light" data-slide="2">
+        <div class="slide-header">
+          <span class="eyebrow">PROBLEM &amp; ÇÖZÜM</span>
+          <h2>Bunu Yapma Nedenimiz ve Ne Yaptığımız</h2>
+        </div>
+
+        <div class="problem-aim-grid">
+          <div class="pa-card pa-problem">
+            <div class="pa-label">PROBLEM</div>
+            <p>
+              Meşguliyeti olan, okuma yazma bilmeyen, yakını görmekte zorluk yaşayan ve belirli
+              oranda görme engeli olan müşterilerimiz para transferi, hesap bilgileri ve borç
+              bilgileri gibi işlemleri yaparken zorluk çekmektedir.
+            </p>
+          </div>
+          <div class="pa-card pa-aim">
+            <div class="pa-label">AMAÇ</div>
+            <p>
+              Ekrana dokunmadan yalnızca sesle yönetilen hızlı, güvenilir ve erişilebilir bir
+              bankacılık deneyimi sunmak.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-label">Ne Yaptık?</div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-num">01</span>
+            <h3>Otomatik Sesli Döngü</h3>
+            <p>Asistan yanıtı sesli okur, konuşması bitince mikrofonu otomatik açar; 3 sn sessizlikte komutu metne döküp gönderir.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num">02</span>
+            <h3>Sohbet İçi Güvenli Giriş</h3>
+            <p>“Giriş mi yapmak istiyorsunuz, bilgi mi almak istiyorsunuz?” sorusu sonrası Face ID / Parmak İzi (veya şifre) doğrulaması.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num">03</span>
+            <h3>Diyalog İçi Havale &amp; Otomatik SMS</h3>
+            <p>Kayıtlı alıcı hafızası (Müşteri 1, 2, 3), kurumsal sesli onay kaydı bilgilendirmesi ve gelen SMS kodunun otomatik okunmasıyla tek ekranda işlem.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num">04</span>
+            <h3>“Merhaba Banka Asistan”</h3>
+            <p>Uygulama açıkken uyandırma kelimesiyle sohbet kendiliğinden açılır.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num">05</span>
+            <h3>Akıllı Havale Detayları</h3>
+            <p>Yeni alıcıya ad ve IBAN’ı sesle verme, “250 (iki yüz elli)” gibi yazıyla söylenen tutarı anlama, her adımda “iptal / vazgeç” ve yetersiz bakiye uyarısı.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num">06</span>
+            <h3>Sesli Hesap Özetleri</h3>
+            <p>Günün özeti, aylık harcama dağılımı (market, fatura, ulaşım) ve son 30 günün iadeleri sesle okunur.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: KIYASLAMA -->
+      <section class="slide slide-light" data-slide="3">
+        <div class="slide-header">
+          <span class="eyebrow">KIYASLAMA</span>
+          <h2>Mevcut Ziraat Asistan ve Diğer Bankalarla Kıyaslama</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Özellik</th>
+                <th>Mevcut Ziraat Asistan</th>
+                <th>Garanti BBVA (Ugi) &amp; İş Bankası (Maxi)</th>
+                <th>VakıfBank (ViBi) &amp; Akbank Asistan</th>
+                <th class="highlight-col">Bizim Tasarımımız</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="feat-col">Mikrofon Kullanımı</td>
+                <td>Ağırlıklı yazılı &amp; buton</td>
+                <td>Mikrofon tuşuna basarak konuşma</td>
+                <td>Mikrofon tuşuna basarak konuşma</td>
+                <td class="highlight-col">Konuşma bitince otomatik dinleme + 3 sn sessizlikte gönderim</td>
+              </tr>
+              <tr>
+                <td class="feat-col">İşlem</td>
+                <td>Seçenek sunar, “İşlem Yap” ile forma atar</td>
+                <td>Asistan üzerinden transfer yapılabiliyor</td>
+                <td>Asistan üzerinden transfer yapılabiliyor</td>
+                <td class="highlight-col">Sohbetten çıkmadan, ekrana dokunmadan, tamamen sesle işlem</td>
+              </tr>
+              <tr>
+                <td class="feat-col">Güvenlik &amp; Sesli Onay</td>
+                <td>Formda manuel onay</td>
+                <td>Standart işlem onayı</td>
+                <td>Standart işlem onayı</td>
+                <td class="highlight-col">Kurumsal sesli onay kaydı bilgilendirmesi</td>
+              </tr>
+              <tr>
+                <td class="feat-col">SMS Doğrulama</td>
+                <td>Manuel giriş</td>
+                <td>Manuel / standart akış</td>
+                <td>Manuel / standart akış</td>
+                <td class="highlight-col">İzin verilmişse SMS kodunu otomatik okuma</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: DEMO VİDEO -->
+      <section class="slide slide-dark" data-slide="4">
+        <div class="video-slide-header">
+          <span class="eyebrow eyebrow-dark">CANLI DEMO</span>
+          <h2>Tam Sesli Bankacılık Asistanı Uygulama Akışı</h2>
+        </div>
+        <div class="video-stage">
+          <video
+            id="demoVideo"
+            src="media/media1.mp4"
+            poster="media/image2.png"
+            controls
+            playsinline
+            preload="auto"
+          ></video>
+          <button class="unmute-pill hidden" id="unmuteBtn" type="button">
+            🔇 Sesi Açmak İçin Tıklayın
+          </button>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: KAPANIŞ -->
+      <section class="slide slide-closing" data-slide="5">
+        <div class="closing-inner">
+          <div class="closing-mark">✓</div>
+          <h2>Beni dinlediğiniz için<br /><span>teşekkür ederim.</span></h2>
+          <p class="closing-meta">Mert YILDIRIM · Sicil No: ZBB03651</p>
+          <div class="closing-actions">
+            <button class="btn-primary" id="restartBtn" type="button">Başa Dön</button>
+            <a class="btn-ghost" href="Tam%20Sesli%20Bankac%C4%B1l%C4%B1k%20Asistan%C4%B1%20Ziraat.pptx" download>Sunumu İndir (.pptx)</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- NAVIGATION CONTROLS -->
+    <footer class="deck-nav">
+      <button class="nav-btn" id="prevBtn" type="button" aria-label="Önceki slayt">← Önceki</button>
+      <div class="dots" id="dots" aria-label="Slayt seçimi"></div>
+      <div class="nav-right">
+        <span class="slide-counter" id="slideCounter">1 / 5</span>
+        <button class="nav-btn icon-btn" id="fsBtn" type="button" title="Tam Ekran (F)">⛶</button>
+        <button class="nav-btn" id="nextBtn" type="button" aria-label="Sonraki slayt">Sonraki →</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
